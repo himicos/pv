@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "promptvelocity"
+version = "1.0.0"
+description = "Measure your prompting velocity — thought-to-action metrics for AI CLI interactions"
+requires-python = ">=3.10"
+dependencies = [
+    "rich>=13.0,<15",
+    "prompt_toolkit>=3.0,<4",
+]
+
+[project.scripts]
+pv = "pv.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

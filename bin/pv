@@ -1,0 +1,3 @@
+#!/bin/bash
+# PromptVelocity — global launcher
+exec /Users/apple/pv/.venv/bin/pv "$@"
